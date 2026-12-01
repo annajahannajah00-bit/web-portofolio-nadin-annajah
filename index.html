@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website portofolio pribadi Nadin Annajah, mahasiswa Teknik Informatika.">
+  <title>Portofolio | Nadin Annajah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">NADIN<span>.</span></a>
+      <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="nav-button">Hubungi Saya ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
+          <h1>Halo, saya<br><span>Nadin Annajah</span></h1>
+          <h2>Mahasiswa Teknik Informatika</h2>
+          <p>Saya merupakan mahasiswa Universitas Teknologi Mataram yang tertarik mempelajari teknologi, pemrograman, dan pengembangan website. Saya senang mencoba hal baru serta mengembangkan kemampuan melalui proses belajar dan berbagai tugas perkuliahan.</p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">Kenali Saya <span>↗</span></a>
+            <a href="#contact" class="btn btn-outline">Kontak Saya</a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/nadinannajah/" target="_blank" rel="noopener">Instagram</a>
+            <a href="mailto:nadinannajah00@gmail.com">Email</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="assets/images/profile.jpg" alt="Foto profil Nadin Annajah"
+                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
+            <div class="photo-fallback" id="photoFallback"><span>NA</span><small>Tambahkan foto profil</small></div>
+          </div>
+          <div class="floating-note"><span class="note-icon">✦</span><div><strong>Terus Belajar</strong><small>Grow every day</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">ABOUT ME</span><h2>Tentang <span>Saya</span></h2><p>Mengenal lebih dekat profil dan perjalanan belajar saya.</p></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <h3>Belajar, berkembang, dan berkarya di dunia teknologi.</h3>
+            <p>Nama saya Nadin Annajah, mahasiswa Program Studi Teknik Informatika di Universitas Teknologi Mataram. Saat ini saya sedang mengembangkan pengetahuan di bidang teknologi informasi, khususnya pemrograman dasar, pembuatan website, dan pengelolaan basis data.</p>
+            <p>Melalui perkuliahan dan praktikum, saya berusaha meningkatkan kemampuan berpikir logis, kreativitas, serta keterampilan dalam menyelesaikan masalah.</p>
+          </div>
+          <div class="profile-details">
+            <div class="detail"><small>Nama Lengkap</small><strong>Nadin Annajah</strong></div>
+            <div class="detail"><small>NIM</small><strong>25TI057</strong></div>
+            <div class="detail"><small>Program Studi</small><strong>Teknik Informatika</strong></div>
+            <div class="detail"><small>Kelas</small><strong>TI B</strong></div>
+            <div class="detail"><small>Universitas</small><strong>Universitas Teknologi Mataram</strong></div>
+            <div class="detail"><small>Hobi</small><strong>Mendengarkan musik</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">MY ABILITIES</span><h2>Keahlian <span>Saya</span></h2><p>Kemampuan yang sedang dan terus saya kembangkan.</p></div>
+        <div class="card-grid">
+          <article class="info-card"><div class="card-icon">⌘</div><h3>HTML</h3><p>Menyusun struktur halaman website menggunakan elemen HTML.</p></article>
+          <article class="info-card"><div class="card-icon">✧</div><h3>CSS</h3><p>Mengatur warna, tata letak, tipografi, dan tampilan website.</p></article>
+          <article class="info-card"><div class="card-icon">JS</div><h3>JavaScript Dasar</h3><p>Mempelajari logika pemrograman dan interaksi sederhana pada website.</p></article>
+          <article class="info-card"><div class="card-icon">▤</div><h3>Microsoft Office</h3><p>Menggunakan Word dan PowerPoint untuk tugas serta presentasi kuliah.</p></article>
+          <article class="info-card"><div class="card-icon">⌕</div><h3>Basis Data</h3><p>Mempelajari konsep tabel, query SQL, dan pengelolaan data.</p></article>
+          <article class="info-card"><div class="card-icon">♡</div><h3>Kerja Sama</h3><p>Berlatih berkomunikasi dan menyelesaikan tugas bersama kelompok.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">MY JOURNEY</span><h2>Pendidikan & <span>Pengalaman</span></h2><p>Perjalanan pendidikan dan pengalaman belajar saya.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">Saat ini</span><h3>Mahasiswa Teknik Informatika</h3><h4>Universitas Teknologi Mataram</h4><p>Menempuh pendidikan tinggi dan mempelajari dasar-dasar teknologi informasi, pemrograman, serta pengembangan sistem.</p></article>
+          <article class="timeline-item"><span class="timeline-date">Kegiatan perkuliahan</span><h3>Praktikum dan Tugas Perkuliahan</h3><h4>Program Studi Teknik Informatika</h4><p>Mengerjakan latihan pemrograman, membuat halaman website, menyusun presentasi, dan mengembangkan proyek sederhana.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">MY WORK</span><h2>Proyek & <span>Karya</span></h2><p>Beberapa contoh proyek pembelajaran yang pernah dan sedang dikembangkan.</p></div>
+        <div class="card-grid project-grid">
+          <article class="project-card"><span class="project-tag">WEB DEVELOPMENT</span><h3>Website Portofolio Pribadi</h3><p>Website profil pribadi menggunakan HTML, CSS, dan JavaScript dengan desain responsif.</p><span class="project-number">01</span></article>
+          <article class="project-card"><span class="project-tag">DATABASE</span><h3>Sistem Informasi Rental Kendaraan</h3><p>Latihan perancangan basis data dan penggunaan query SQL untuk mengelola data penyewaan.</p><span class="project-number">02</span></article>
+          <article class="project-card"><span class="project-tag">PROGRAMMING</span><h3>Sistem Keuangan Mahasiswa</h3><p>Proyek pembelajaran untuk mencatat, mengubah, menghapus, dan menyimpan data keuangan sederhana.</p><span class="project-number">03</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>Mari Terhubung!</h2>
+          <p>Terima kasih sudah mengunjungi website portofolio saya. Silakan hubungi saya melalui email atau Instagram.</p>
+          <a class="btn btn-primary" href="mailto:nadinannajah00@gmail.com">Kirim Email ↗</a>
+          <a class="contact-instagram" href="https://www.instagram.com/nadinannajah/" target="_blank" rel="noopener">Instagram: @nadinannajah</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-content"><a href="#home" class="logo">NADIN<span>.</span></a><p>© 2026 Nadin Annajah. Dibuat untuk tugas praktikum Pemrograman Web.</p><a href="#home">Kembali ke atas ↑</a></div></footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
